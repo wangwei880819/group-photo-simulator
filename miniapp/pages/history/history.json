@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "history-item": "../../components/history-item/history-item"
+  },
+  "navigationBarTitleText": "历史记录",
+  "enablePullDownRefresh": true,
+  "onReachBottomDistance": 100
+}

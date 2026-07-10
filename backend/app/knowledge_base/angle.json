@@ -1,0 +1,47 @@
+{
+  "category": "angle_perspective",
+  "name": "拍摄角度",
+  "description": "合照拍摄时的相机高度和角度选择",
+  "items": [
+    {
+      "id": "angle_eye_level",
+      "name": "平视角度",
+      "description": "相机与人物眼睛同高度拍摄，最自然真实的视角，适合大多数场景",
+      "prompt_snippet": "camera at eye level, natural and true-to-life perspective, most versatile angle for general group photos",
+      "applicable_scenarios": ["family_photo", "team_photo", "travel", "friends", "graduation"],
+      "people_range": [1, 15],
+      "keywords": ["平视", "眼睛高度", "自然", "真实"],
+      "priority": 10
+    },
+    {
+      "id": "angle_chest_level",
+      "name": "胸口高度",
+      "description": "相机在人物胸口高度仰拍，可以拉长身形，让人看起来更高挑",
+      "prompt_snippet": "camera at chest level looking slightly upward, elongating body proportions and making people appear taller and more elegant",
+      "applicable_scenarios": ["family_photo", "wedding", "friends", "team_photo"],
+      "people_range": [1, 10],
+      "keywords": ["胸口", "稍微仰拍", "拉长", "高挑"],
+      "priority": 7
+    },
+    {
+      "id": "angle_low",
+      "name": "低角度仰拍",
+      "description": "相机从较低位置向上拍摄，增强气势和视觉张力，适合营造大场面感",
+      "prompt_snippet": "low angle shot looking upward, creating a grand and imposing effect, enhancing the sense of scale and presence",
+      "applicable_scenarios": ["graduation", "team_photo", "travel"],
+      "people_range": [3, 15],
+      "keywords": ["仰拍", "低角度", "气势", "高大", "壮观"],
+      "priority": 6
+    },
+    {
+      "id": "angle_high",
+      "name": "高角度俯拍",
+      "description": "相机从较高位置向下拍摄，适合大群体展示完整队形，画面包容性强",
+      "prompt_snippet": "high angle shot looking downward, capturing the full formation of a large group, inclusive and comprehensive view",
+      "applicable_scenarios": ["graduation", "team_photo", "festival"],
+      "people_range": [6, 15],
+      "keywords": ["俯拍", "高角度", "鸟瞰", "大全景", "俯视"],
+      "priority": 7
+    }
+  ]
+}

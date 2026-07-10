@@ -1,0 +1,67 @@
+{
+  "category": "clothing",
+  "name": "服装搭配",
+  "description": "多人合照中的服装颜色和风格协调技巧",
+  "items": [
+    {
+      "id": "cloth_unified",
+      "name": "统一色系搭配",
+      "description": "全体人员穿着同一色系或主色调的服装，画面协调统一，视觉冲击力强",
+      "prompt_snippet": "everyone wearing clothes in a unified color palette or matching tones, cohesive and visually harmonious group appearance",
+      "applicable_scenarios": ["family_photo", "team_photo", "graduation", "wedding"],
+      "people_range": [2, 15],
+      "keywords": ["统一色系", "同色", "协调", "统一", "同款", "配套"],
+      "priority": 9
+    },
+    {
+      "id": "cloth_complementary",
+      "name": "互补色搭配",
+      "description": "选择2-3种互补或邻近色进行搭配，既有层次又不显杂乱",
+      "prompt_snippet": "clothing in 2-3 complementary or analogous colors, creating visual interest and depth without looking chaotic",
+      "applicable_scenarios": ["family_photo", "friends", "travel"],
+      "people_range": [2, 8],
+      "keywords": ["互补色", "搭配", "配色", "邻近色", "和谐"],
+      "priority": 8
+    },
+    {
+      "id": "cloth_avoid_pattern",
+      "name": "避免过于花哨",
+      "description": "避免大面积的复杂图案和过于鲜艳的荧光色，容易分散视觉焦点",
+      "prompt_snippet": "avoiding overly complex patterns or neon bright colors, keeping clothing simple and elegant to maintain visual focus on faces",
+      "applicable_scenarios": ["family_photo", "team_photo", "wedding", "graduation"],
+      "people_range": [2, 15],
+      "keywords": ["简洁", "素雅", "纯色", "不花哨", "大方"],
+      "priority": 7
+    },
+    {
+      "id": "cloth_seasonal",
+      "name": "季节协调搭配",
+      "description": "根据季节选择合适的服装风格：春装轻薄明亮、夏装清爽、秋装温暖、冬装厚实保暖",
+      "prompt_snippet": "season-appropriate clothing: light and bright for spring, fresh and breezy for summer, warm earth tones for autumn, cozy layers for winter",
+      "applicable_scenarios": ["family_photo", "travel", "friends"],
+      "people_range": [1, 15],
+      "keywords": ["春天", "夏天", "秋天", "冬天", "季节", "春装", "夏装", "秋装", "冬装"],
+      "priority": 8
+    },
+    {
+      "id": "cloth_formal",
+      "name": "正式着装",
+      "description": "西服、套装、学士服等正式服装，适合典礼、毕业、商务场合",
+      "prompt_snippet": "formal attire including suits, uniforms or academic gowns, professional and ceremonial appearance",
+      "applicable_scenarios": ["team_photo", "graduation", "wedding"],
+      "people_range": [2, 15],
+      "keywords": ["正式", "西服", "西装", "套装", "学士服", "礼服", "正装"],
+      "priority": 8
+    },
+    {
+      "id": "cloth_casual",
+      "name": "休闲搭配",
+      "description": "T恤、牛仔裤等休闲服装，搭配自然融洽，适合日常出游和聚会",
+      "prompt_snippet": "casual clothing like t-shirts, jeans and comfortable wear, relaxed and natural style perfect for everyday outings",
+      "applicable_scenarios": ["friends", "travel", "birthday"],
+      "people_range": [1, 12],
+      "keywords": ["休闲", "T恤", "牛仔裤", "便装", "日常", "轻松"],
+      "priority": 7
+    }
+  ]
+}

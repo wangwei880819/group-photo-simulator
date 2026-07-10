@@ -1,0 +1,79 @@
+<!--pages/result/result.wxml-->
+<view class="container">
+  <!-- 加载中 -->
+  <view wx:if="{{loading}}" class="loading-area">
+    <text>加载结果中...</text>
+  </view>
+
+  <!-- 结果图片 -->
+  <view wx:else class="result-area">
+    <view class="image-wrapper" bindtap="onPreviewImage">
+      <image
+        src="{{imageUrl}}"
+        mode="widthFix"
+        class="result-image"
+      />
+    </view>
+
+    <!-- 拍照技巧 -->
+    <view class="card collapsible" wx:if="{{annotations.techniques.length > 0}}">
+      <view class="collapsible-header" bindtap="toggleSection" data-section="showTechniques">
+        <text class="section-title">📷 拍照技巧</text>
+        <text class="toggle-icon">{{showTechniques ? '▲' : '▼'}}</text>
+      </view>
+      <view wx:if="{{showTechniques}}">
+        <view wx:for="{{annotations.techniques}}" wx:key="name" class="technique-item">
+          <text class="tech-category">【{{item.category}}】</text>
+          <text class="tech-name">{{item.name}}</text>
+          <text class="tech-desc">{{item.description || item.explanation}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 场景信息 -->
+    <view class="card collapsible" wx:if="{{annotations.scene}}">
+      <view class="collapsible-header" bindtap="toggleSection" data-section="showScene">
+        <text class="section-title">📍 场景信息</text>
+        <text class="toggle-icon">{{showScene ? '▲' : '▼'}}</text>
+      </view>
+      <view wx:if="{{showScene}}" class="scene-info">
+        <view class="info-row">
+          <text class="info-label">人数：</text>
+          <text class="info-value">{{annotations.scene.people_count}}人</text>
+        </view>
+        <view class="info-row">
+          <text class="info-label">场景：</text>
+          <text class="info-value">{{annotations.scene.scene_type}}</text>
+        </view>
+        <view class="info-row">
+          <text class="info-label">风格：</text>
+          <text class="info-value">{{annotations.scene.composition_style}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 人物位置 -->
+    <view class="card collapsible" wx:if="{{annotations.characters.length > 0}}">
+      <view class="collapsible-header" bindtap="toggleSection" data-section="showCharacters">
+        <text class="section-title">👥 人物位置</text>
+        <text class="toggle-icon">{{showCharacters ? '▲' : '▼'}}</text>
+      </view>
+      <view wx:if="{{showCharacters}}" class="char-grid">
+        <view wx:for="{{annotations.characters}}" wx:key="role" class="char-tag">
+          <text class="char-role">{{item.role}}</text>
+          <text class="char-pos">📍 {{item.position}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 操作按钮 -->
+    <view class="action-btns">
+      <button class="btn-primary" bindtap="onSave" loading="{{saving}}">
+        💾 保存到相册
+      </button>
+      <button class="btn-secondary" bindtap="onRegenerate">
+        🔄 重新生成
+      </button>
+    </view>
+  </view>
+</view>

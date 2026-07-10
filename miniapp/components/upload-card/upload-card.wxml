@@ -1,0 +1,20 @@
+<!-- components/upload-card/upload-card.wxml -->
+<!-- 通用上传卡片：两种状态 — 预览模式 / 上传占位模式 -->
+
+<view class="upload-card {{customClass}}">
+  <text wx:if="{{label}}" class="label">{{label}}</text>
+
+  <!-- 已选择图片：预览模式 -->
+  <view wx:if="{{isPreview && imagePath}}" class="preview-box" bindtap="onPreview">
+    <image src="{{imagePath}}" mode="{{imageMode}}" class="preview-img" />
+    <view wx:if="{{!disabled}}" class="remove-btn" catchtap="onRemove">
+      <text class="remove-icon">✕</text>
+    </view>
+  </view>
+
+  <!-- 未选择：上传占位 -->
+  <view wx:else class="upload-placeholder" bindtap="onChoose">
+    <text class="placeholder-icon">{{icon}}</text>
+    <text class="placeholder-text">{{hint}}</text>
+  </view>
+</view>

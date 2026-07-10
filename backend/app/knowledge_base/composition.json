@@ -1,0 +1,77 @@
+{
+  "category": "composition",
+  "name": "构图技巧",
+  "description": "多人合照的构图方式和视觉布局技巧",
+  "items": [
+    {
+      "id": "composition_triangle",
+      "name": "三角形构图",
+      "description": "将人物按照高矮错落排列，视觉上形成三角形，画面稳定有力，是最经典的多人合照构图方式",
+      "prompt_snippet": "people arranged in a triangular composition, tallest person in the center, shorter people on the sides, forming a natural triangular structure",
+      "applicable_scenarios": ["family_photo", "team_photo", "graduation"],
+      "people_range": [3, 15],
+      "keywords": ["三角形", "三角构图", "稳定", "错落", "V字"],
+      "priority": 10
+    },
+    {
+      "id": "composition_thirds",
+      "name": "三分法/九宫格构图",
+      "description": "将画面横竖三等分，把人物主体放在交叉点上，画面平衡自然",
+      "prompt_snippet": "group positioned at the intersection points of the rule of thirds grid, balanced and natural composition",
+      "applicable_scenarios": ["family_photo", "travel", "friends"],
+      "people_range": [2, 8],
+      "keywords": ["三分法", "九宫格", "黄金点", "交叉点"],
+      "priority": 8
+    },
+    {
+      "id": "composition_symmetry",
+      "name": "对称构图",
+      "description": "人物左右对称排列，画面端庄大气，适合正式场合",
+      "prompt_snippet": "symmetrical arrangement of people, mirror-like balance on both sides, formal and dignified composition",
+      "applicable_scenarios": ["team_photo", "wedding", "graduation"],
+      "people_range": [2, 15],
+      "keywords": ["对称", "平衡", "端庄", "正式", "左右对称"],
+      "priority": 7
+    },
+    {
+      "id": "composition_center",
+      "name": "中心构图",
+      "description": "将核心人物（如长辈、领导）放在画面中央，其他人环绕排列，突出主体",
+      "prompt_snippet": "main subject centered in the frame, others arranged around them in a balanced circle, creates a strong focal point",
+      "applicable_scenarios": ["family_photo", "team_photo", "birthday", "festival"],
+      "people_range": [3, 10],
+      "keywords": ["中心", "中央", "环绕", "围绕", "突出"],
+      "priority": 8
+    },
+    {
+      "id": "composition_diagonal",
+      "name": "对角构图",
+      "description": "人物沿对角线方向排列，增加画面动感和层次感",
+      "prompt_snippet": "people arranged along a diagonal line across the frame, creating dynamic visual flow and depth",
+      "applicable_scenarios": ["travel", "friends", "graduation"],
+      "people_range": [2, 8],
+      "keywords": ["对角线", "斜线", "动感", "层次"],
+      "priority": 6
+    },
+    {
+      "id": "composition_frame",
+      "name": "框架构图",
+      "description": "利用门框、窗户、树木等自然框架将人物包围，聚焦视线",
+      "prompt_snippet": "people framed by natural elements like door frames, windows, or tree branches, creating a focused visual effect",
+      "applicable_scenarios": ["travel", "family_photo", "wedding"],
+      "people_range": [1, 8],
+      "keywords": ["框架", "门框", "窗户", "聚焦", "框景"],
+      "priority": 7
+    },
+    {
+      "id": "composition_golden",
+      "name": "黄金分割构图",
+      "description": "将人物放置在画面黄金分割点（约0.618处），视觉感受最舒适",
+      "prompt_snippet": "group placed at the golden ratio point of the frame, the most visually pleasing and natural composition",
+      "applicable_scenarios": ["family_photo", "wedding", "travel"],
+      "people_range": [2, 6],
+      "keywords": ["黄金分割", "0.618", "黄金比例", "舒适"],
+      "priority": 7
+    }
+  ]
+}

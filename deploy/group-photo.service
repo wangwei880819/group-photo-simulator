@@ -1,0 +1,26 @@
+[Unit]
+Description=Group Photo Simulator API
+After=network.target
+
+[Service]
+Type=simple
+User=appuser
+Group=appuser
+WorkingDirectory=/home/appuser/group-photo/backend
+Environment=PATH=/home/appuser/group-photo/backend/venv/bin:/usr/bin
+ExecStart=/home/appuser/group-photo/backend/venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 4
+Restart=always
+RestartSec=5
+StandardOutput=append:/data/group-photo/logs/app.log
+StandardError=append:/data/group-photo/logs/app_error.log
+
+# 安全加固
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/data/group-photo/storage
+ReadWritePaths=/home/appuser/group-photo/backend/storage
+
+[Install]
+WantedBy=multi-user.target

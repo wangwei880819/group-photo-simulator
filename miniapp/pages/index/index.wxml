@@ -1,0 +1,43 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <!-- 头部 -->
+  <view class="header">
+    <view class="logo-area">
+      <text class="logo-icon">📸</text>
+    </view>
+    <text class="app-name">合照拍照模拟器</text>
+    <text class="app-desc">AI智能生成你的专属大合照</text>
+  </view>
+
+  <!-- 功能卡片滑动 -->
+  <swiper class="feature-swiper" indicator-dots autoplay interval="4000" circular>
+    <swiper-item wx:for="{{features}}" wx:key="title">
+      <view class="feature-card">
+        <text class="feature-icon">{{item.icon}}</text>
+        <text class="feature-title">{{item.title}}</text>
+        <text class="feature-desc">{{item.desc}}</text>
+      </view>
+    </swiper-item>
+  </swiper>
+
+  <!-- 开始按钮 -->
+  <view class="action-area">
+    <button class="btn-primary start-btn" bindtap="goCreate">
+      🚀 开始创建合影
+    </button>
+  </view>
+
+  <!-- 每日小贴士 -->
+  <view class="card tip-card" wx:if="{{dailyTip}}">
+    <text class="tip-label">💡 今日拍照小贴士</text>
+    <text class="tip-content">{{dailyTip}}</text>
+  </view>
+
+  <!-- 底部入口 -->
+  <view class="bottom-actions">
+    <view class="bottom-btn" bindtap="goHistory">
+      <text class="bottom-icon">🕐</text>
+      <text>历史记录</text>
+    </view>
+  </view>
+</view>

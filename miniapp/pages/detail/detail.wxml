@@ -1,0 +1,40 @@
+<!--pages/detail/detail.wxml-->
+<view class="container">
+  <view wx:if="{{loading}}" class="loading-area">
+    <text>加载中...</text>
+  </view>
+
+  <view wx:elif="{{detail}}" class="detail-area">
+    <!-- 图片 -->
+    <view class="image-wrapper" bindtap="onPreviewImage">
+      <image src="{{detail.image_url}}" mode="widthFix" class="result-image" />
+    </view>
+
+    <!-- 原始描述 -->
+    <view class="card">
+      <text class="section-title">📝 原始描述</text>
+      <text class="original-desc">{{detail.description}}</text>
+    </view>
+
+    <!-- 场景信息 -->
+    <view class="card">
+      <text class="section-title">📍 场景信息</text>
+      <view class="info-grid">
+        <view class="info-item">
+          <text class="info-label">人数</text>
+          <text class="info-num">{{detail.people_count}}人</text>
+        </view>
+        <view class="info-item">
+          <text class="info-label">场景</text>
+          <text class="info-num">{{detail.scene_type}}</text>
+        </view>
+        <view class="info-item">
+          <text class="info-label">风格</text>
+          <text class="info-num">{{detail.style}}</text>
+        </view>
+      </view>
+    </view>
+
+    <button class="btn-primary save-btn" bindtap="onSave">💾 保存到相册</button>
+  </view>
+</view>

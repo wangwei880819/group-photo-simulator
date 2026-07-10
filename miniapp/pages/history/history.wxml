@@ -1,0 +1,37 @@
+<!-- pages/history/history.wxml -->
+<view class="container">
+  <!-- 统计条 -->
+  <view class="stats-bar" wx:if="{{total > 0}}">
+    <text class="stats-text">共 {{total}} 条记录</text>
+    <text wx:if="{{!loading}}" class="stats-text" bindtap="onRefresh">
+      ↻ 刷新
+    </text>
+  </view>
+
+  <!-- 空状态 -->
+  <view wx:if="{{items.length === 0 && !loading}}" class="empty-state">
+    <text class="empty-icon">📋</text>
+    <text class="empty-title">还没有生成记录</text>
+    <text class="empty-desc">快去创建你的第一组合照吧</text>
+  </view>
+
+  <!-- 列表 — 使用 history-item 组件 -->
+  <view class="history-list">
+    <history-item
+      wx:for="{{items}}"
+      wx:key="id"
+      item="{{item}}"
+      showDelete="{{true}}"
+      bind:tap="onHistoryItemTap"
+      bind:delete="onHistoryItemDelete"
+    />
+  </view>
+
+  <!-- 加载状态 -->
+  <view wx:if="{{loading}}" class="loading-more">
+    <text>加载中...</text>
+  </view>
+  <view wx:elif="{{!hasMore && items.length > 0}}" class="no-more">
+    <text>— 没有更多了 —</text>
+  </view>
+</view>

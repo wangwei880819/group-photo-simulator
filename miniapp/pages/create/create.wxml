@@ -1,0 +1,83 @@
+<!--pages/create/create.wxml-->
+<view class="container">
+  <!-- 拍照描述 -->
+  <view class="card">
+    <text class="section-title">📝 拍照诉求描述</text>
+    <textarea
+      class="desc-input"
+      placeholder="请描述你想生成什么样的合照...&#10;&#10;例如：一家五口在春天的公园里拍温馨合影，爷爷奶奶坐中间，爸爸妈妈站后排，小朋友坐在前面"
+      maxlength="500"
+      value="{{description}}"
+      bindinput="onDescriptionInput"
+    />
+    <text class="char-count">{{description.length}}/500</text>
+  </view>
+
+  <!-- 场景参考图 — 使用组件 -->
+  <view class="card">
+    <upload-card
+      label="🖼 场景参考图 (可选)"
+      hint="点击上传场景图片"
+      imagePath="{{sceneImagePath}}"
+      imageMode="aspectFill"
+      bind:choose="onSceneImageChosen"
+      bind:remove="onSceneImageRemoved"
+    />
+  </view>
+
+  <!-- 风格选择 -->
+  <view class="card">
+    <text class="section-title">🎨 照片风格</text>
+    <view class="style-list">
+      <view
+        wx:for="{{styles}}"
+        wx:key="*this"
+        class="style-item {{style === item ? 'active' : ''}}"
+        bindtap="onSelectStyle"
+        data-style="{{item}}"
+      >{{item}}</view>
+    </view>
+  </view>
+
+  <!-- 人物信息 — 使用组件 -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">👥 人物信息 ({{characters.length}}/15人)</text>
+    </view>
+
+    <view wx:if="{{characters.length === 0}}" class="hint-text">
+      请添加参与合照的人物，可上传照片或文字描述特征
+    </view>
+
+    <character-input
+      wx:for="{{characters}}"
+      wx:key="id"
+      character="{{item}}"
+      index="{{index}}"
+      total="{{characters.length}}"
+      showDelete="{{true}}"
+      bind:change="onCharacterChanged"
+      bind:photoChoose="onCharPhotoChosen"
+      bind:photoRemove="onCharPhotoRemoved"
+      bind:delete="onCharacterDeleted"
+    />
+
+    <!-- 添加人物按钮 -->
+    <view class="add-char-btn" bindtap="onAddCharacter">
+      <text class="add-icon">+</text>
+      <text>添加人物</text>
+    </view>
+  </view>
+
+  <!-- 提交按钮 -->
+  <view class="submit-area">
+    <button
+      class="btn-primary submit-btn"
+      disabled="{{!canSubmit || submitting}}"
+      loading="{{submitting}}"
+      bindtap="onSubmit"
+    >
+      🎨 开始生成 ({{characters.length}}人)
+    </button>
+  </view>
+</view>

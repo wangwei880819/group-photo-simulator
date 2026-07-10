@@ -1,0 +1,87 @@
+{
+  "category": "positioning",
+  "name": "站位排列",
+  "description": "多人合照中人物的空间位置排列技巧",
+  "items": [
+    {
+      "id": "pos_squat_stand",
+      "name": "前排蹲姿+后排站立",
+      "description": "前排人物采用蹲姿或坐姿，后排站立，形成前后层次，画面饱满而不遮挡",
+      "prompt_snippet": "front row squatting or kneeling, back row standing behind them, creating clear layered depth without blocking anyone",
+      "applicable_scenarios": ["family_photo", "team_photo", "graduation", "friends", "festival"],
+      "people_range": [4, 15],
+      "keywords": ["蹲姿", "蹲下", "半蹲", "前后排", "前蹲后站"],
+      "priority": 10
+    },
+    {
+      "id": "pos_sit_stand",
+      "name": "前排坐姿+后排站立",
+      "description": "前排坐在椅子或台阶上，后排站在身后，适合有长辈或儿童的场合",
+      "prompt_snippet": "front row seated on chairs or steps, back row standing behind, formal yet warm arrangement suitable for elders and children",
+      "applicable_scenarios": ["family_photo", "team_photo", "festival"],
+      "people_range": [4, 12],
+      "keywords": ["坐下", "坐着", "椅子", "台阶", "前坐后站"],
+      "priority": 9
+    },
+    {
+      "id": "pos_arc",
+      "name": "弧形排列",
+      "description": "人物沿弧形曲线排列，从中央向两侧展开，视觉开阔，适合大场景",
+      "prompt_snippet": "people arranged along a gentle arc curve, spreading outward from the center, creating a wide and open visual effect",
+      "applicable_scenarios": ["graduation", "team_photo", "travel", "festival"],
+      "people_range": [6, 15],
+      "keywords": ["弧形", "弧形排列", "扇形", "曲线"],
+      "priority": 8
+    },
+    {
+      "id": "pos_v_shape",
+      "name": "V字形排列",
+      "description": "人物排列成V字形，中央靠前两侧退后，视觉焦点集中",
+      "prompt_snippet": "people arranged in a V-shape formation, center person slightly forward, others stepping back to form the wings",
+      "applicable_scenarios": ["team_photo", "friends", "graduation"],
+      "people_range": [5, 12],
+      "keywords": ["V字", "V形", "V型", "扇形展开"],
+      "priority": 7
+    },
+    {
+      "id": "pos_staggered",
+      "name": "前后交错排列",
+      "description": "人物错开站立，每个人都能被看到，避免遮挡，画面活泼自然",
+      "prompt_snippet": "people staggered at different depths, each person slightly offset so everyone is visible, natural and lively arrangement",
+      "applicable_scenarios": ["friends", "travel", "family_photo"],
+      "people_range": [3, 10],
+      "keywords": ["错开", "交错", "错位", "不遮挡", "散开"],
+      "priority": 7
+    },
+    {
+      "id": "pos_stairs",
+      "name": "阶梯式排列",
+      "description": "利用楼梯或台阶逐级排列，每个人都有完整站位，层次分明",
+      "prompt_snippet": "people arranged on stairs or stepped platforms, each person on a different level, everyone fully visible with clear hierarchy",
+      "applicable_scenarios": ["graduation", "team_photo", "festival"],
+      "people_range": [5, 15],
+      "keywords": ["楼梯", "台阶", "阶梯", "逐级", "层级"],
+      "priority": 8
+    },
+    {
+      "id": "pos_two_rows",
+      "name": "双排平行站位",
+      "description": "简洁的双排站位，适合人数不多时的快速合影",
+      "prompt_snippet": "two straight rows of people, front and back, simple and clean arrangement for small groups",
+      "applicable_scenarios": ["team_photo", "friends", "graduation"],
+      "people_range": [4, 10],
+      "keywords": ["双排", "两排", "两行", "整齐"],
+      "priority": 7
+    },
+    {
+      "id": "pos_three_rows",
+      "name": "三排排列(坐/蹲/站)",
+      "description": "前排蹲姿、中排坐姿、后排站立的三层经典排列，适合中大群体",
+      "prompt_snippet": "three rows arrangement: front row kneeling, middle row seated, back row standing, classic three-tier group photo setup",
+      "applicable_scenarios": ["graduation", "team_photo", "festival", "family_photo"],
+      "people_range": [8, 15],
+      "keywords": ["三排", "三层", "坐蹲站", "大型合影"],
+      "priority": 9
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!-- components/character-input/character-input.wxml -->
+<!-- 单个人物信息输入卡片 -->
+
+<view class="character-card">
+  <!-- 头部：编号 + 删除按钮 -->
+  <view class="character-header">
+    <text class="character-index">人物 {{index + 1}}<text wx:if="{{total > 0}}">/{{total}}</text></text>
+    <text wx:if="{{showDelete && editable}}" class="delete-btn" catchtap="onDelete">删除</text>
+  </view>
+
+  <!-- 合影站位提示 -->
+  <view class="field-row">
+    <text class="field-label">站位/角色</text>
+    <input
+      class="field-input"
+      placeholder="如：爸爸、前排左一"
+      value="{{positionHint}}"
+      disabled="{{!editable}}"
+      bindinput="onPositionInput"
+    />
+  </view>
+
+  <!-- 人物照片 -->
+  <view class="photo-section">
+    <text class="field-label">人物照片</text>
+    <view class="photo-area">
+      <view wx:if="{{photoPath}}" class="photo-preview-box" catchtap="onPreviewPhoto">
+        <image src="{{photoPath}}" mode="aspectFill" class="photo-preview-img" />
+        <view wx:if="{{editable}}" class="remove-photo-btn" catchtap="onRemovePhoto">
+          <text>✕</text>
+        </view>
+      </view>
+      <view wx:else class="photo-upload-btn" bindtap="onChoosePhoto">
+        <text class="upload-icon">📷</text>
+        <text class="upload-text">上传照片</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 文字特征描述 -->
+  <view class="field-row field-desc">
+    <text class="field-label">特征描述</text>
+    <textarea
+      class="desc-input"
+      placeholder="如：45岁男性，戴眼镜，穿蓝色衬衫，笑容和蔼"
+      value="{{description}}"
+      disabled="{{!editable}}"
+      maxlength="200"
+      auto-height
+      bindinput="onDescInput"
+    />
+  </view>
+</view>

@@ -1,0 +1,77 @@
+{
+  "category": "posing",
+  "name": "姿势指导",
+  "description": "多人合照中人物的肢体语言和互动姿势",
+  "items": [
+    {
+      "id": "posing_natural",
+      "name": "自然微笑互动",
+      "description": "人物面向镜头自然微笑，眼神温和，展现真实亲和力",
+      "prompt_snippet": "everyone facing the camera with natural warm smiles, gentle expressions, genuine and approachable look",
+      "applicable_scenarios": ["family_photo", "friends", "travel", "birthday"],
+      "people_range": [1, 15],
+      "keywords": ["自然", "微笑", "笑容", "温和", "亲切"],
+      "priority": 10
+    },
+    {
+      "id": "posing_hands",
+      "name": "手部自然摆放",
+      "description": "双手自然下垂或轻放在身体两侧，也可轻轻搭在旁边人的肩上，避免手部僵硬",
+      "prompt_snippet": "hands naturally relaxed at sides or gently resting on shoulders of people nearby, relaxed and natural hand positioning",
+      "applicable_scenarios": ["team_photo", "family_photo", "graduation"],
+      "people_range": [2, 15],
+      "keywords": ["手", "手臂", "搭肩", "自然", "放松"],
+      "priority": 8
+    },
+    {
+      "id": "posing_body_angle",
+      "name": "身体微侧角度",
+      "description": "身体略微侧转约15-30度，比正面站立更显瘦更自然",
+      "prompt_snippet": "bodies slightly turned at a 15-30 degree angle, more flattering than straight frontal pose, natural and slim appearance",
+      "applicable_scenarios": ["family_photo", "friends", "travel", "wedding"],
+      "people_range": [1, 10],
+      "keywords": ["侧身", "微侧", "斜站", "显瘦"],
+      "priority": 7
+    },
+    {
+      "id": "posing_intimate",
+      "name": "亲密互动姿势",
+      "description": "人物之间有自然的身体互动，如夫妻牵手、亲子拥抱，增加温情氛围",
+      "prompt_snippet": "natural intimate interactions between people, couples holding hands, parents hugging children, warm and loving atmosphere",
+      "applicable_scenarios": ["family_photo", "wedding", "birthday", "festival"],
+      "people_range": [2, 8],
+      "keywords": ["牵手", "拥抱", "搂肩", "搀扶", "亲密", "互动", "温情"],
+      "priority": 9
+    },
+    {
+      "id": "posing_formal_hands",
+      "name": "正式场合站姿",
+      "description": "双手自然垂放体前，男生可双手交叉放于身前，站姿挺拔",
+      "prompt_snippet": "formal standing posture, hands naturally placed in front, confident and upright stance, professional appearance",
+      "applicable_scenarios": ["team_photo", "graduation"],
+      "people_range": [2, 15],
+      "keywords": ["正式", "挺拔", "站直", "端正", "双手交叉"],
+      "priority": 7
+    },
+    {
+      "id": "posing_parent_child",
+      "name": "亲子互动姿势",
+      "description": "父母与孩子之间有视线交流和肢体互动，如蹲下与孩子齐平、抱着小孩等",
+      "prompt_snippet": "parents interacting naturally with children, kneeling to child's eye level or holding small children, warm parent-child connection",
+      "applicable_scenarios": ["family_photo"],
+      "people_range": [2, 8],
+      "keywords": ["亲子", "抱孩子", "蹲下", "父母", "小孩", "宝宝"],
+      "priority": 9
+    },
+    {
+      "id": "posing_group_dynamic",
+      "name": "群体活泼姿势",
+      "description": "大家挥舞手臂、跳跃或不看镜头自然互动，适合年轻群体和活泼场景",
+      "prompt_snippet": "lively group pose with people waving, jumping, or interacting naturally without looking at the camera, energetic and fun atmosphere",
+      "applicable_scenarios": ["friends", "travel", "graduation", "birthday"],
+      "people_range": [2, 8],
+      "keywords": ["活泼", "跳跃", "挥手", "开心", "欢呼", "欢乐", "动感"],
+      "priority": 7
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+/* pages/generating/generating.wxss */
+.animation-area {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 80rpx 0 40rpx;
+}
+
+.spinner {
+  display: flex; gap: 12rpx;
+}
+.dot {
+  width: 16rpx; height: 16rpx; border-radius: 50%;
+  background: #e85d3a;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+.dot:nth-child(2) { animation-delay: 0.2s; }
+.dot:nth-child(3) { animation-delay: 0.4s; }
+.dot:nth-child(4) { animation-delay: 0.6s; }
+
+@keyframes pulse {
+  0%, 100% { transform: scale(0.5); opacity: 0.5; }
+  50% { transform: scale(1.2); opacity: 1; }
+}
+
+.generating-text {
+  font-size: 32rpx; color: #333; font-weight: 600; margin-top: 30rpx;
+}
+.progress-text {
+  font-size: 48rpx; color: #e85d3a; font-weight: 700; margin-top: 10rpx;
+}
+
+/* 步骤 */
+.steps-area {
+  padding: 20rpx 40rpx;
+}
+.step-title {
+  font-size: 26rpx; color: #999; margin-bottom: 20rpx;
+}
+.step-item {
+  display: flex; align-items: flex-start; margin-bottom: 20rpx;
+}
+.step-dot {
+  width: 50rpx; height: 50rpx; border-radius: 50%;
+  background: #f0f0f0; display: flex; align-items: center; justify-content: center;
+  font-size: 24rpx; margin-right: 16rpx; flex-shrink: 0;
+}
+.step-dot.active {
+  background: linear-gradient(135deg, #e85d3a, #f0975c);
+}
+.step-label { font-size: 28rpx; color: #999; }
+.step-label.active-text { color: #e85d3a; font-weight: 600; }
+.step-desc { display: block; font-size: 22rpx; color: #f0975c; margin-top: 4rpx; }
+
+/* 进度条 */
+.progress-bar {
+  height: 8rpx; background: #f0f0f0; margin: 20rpx 40rpx; border-radius: 4rpx; overflow: hidden;
+}
+.progress-fill {
+  height: 100%; background: linear-gradient(90deg, #e85d3a, #f0975c);
+  transition: width 0.5s ease; border-radius: 4rpx;
+}
+
+/* 小贴士 */
+.tip-area { margin: 20rpx 40rpx; }
+.tip-label { font-size: 24rpx; color: #e85d3a; font-weight: 600; }
+.tip-text { display: block; font-size: 24rpx; color: #666; margin-top: 8rpx; line-height: 1.6; }
+
+/* 取消 */
+.cancel-area { text-align: center; padding: 40rpx; }
+.cancel-btn { font-size: 26rpx; color: #999; }

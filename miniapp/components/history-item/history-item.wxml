@@ -1,0 +1,38 @@
+<!-- components/history-item/history-item.wxml -->
+<!-- 历史记录列表项 -->
+
+<view class="history-card" bindtap="onTap" bindlongpress="onLongPress">
+  <!-- 缩略图 -->
+  <view class="card-thumb">
+    <image
+      wx:if="{{item.thumbnailUrl}}"
+      src="{{item.thumbnailUrl}}"
+      mode="aspectFill"
+      class="thumb-img"
+    />
+    <view wx:else class="thumb-placeholder">
+      <text class="placeholder-icon">🖼</text>
+    </view>
+    <!-- 人数角标 -->
+    <view wx:if="{{item.peopleCount}}" class="count-badge">
+      <text>{{item.peopleCount}}人</text>
+    </view>
+  </view>
+
+  <!-- 信息区 -->
+  <view class="card-info">
+    <!-- 描述 -->
+    <text class="card-desc">{{displayDesc}}</text>
+
+    <!-- 元信息 -->
+    <view class="card-meta">
+      <text wx:if="{{item.style}}" class="meta-tag">{{item.style}}</text>
+      <text class="meta-date">{{formattedDate}}</text>
+    </view>
+  </view>
+
+  <!-- 删除按钮 -->
+  <view wx:if="{{showDelete}}" class="card-delete" catchtap="onDelete">
+    <text class="delete-icon">🗑</text>
+  </view>
+</view>

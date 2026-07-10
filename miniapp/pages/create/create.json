@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "upload-card": "../../components/upload-card/upload-card",
+    "character-input": "../../components/character-input/character-input"
+  },
+  "navigationBarTitleText": "创建合照"
+}

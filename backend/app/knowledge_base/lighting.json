@@ -1,0 +1,67 @@
+{
+  "category": "lighting",
+  "name": "光线运用",
+  "description": "合照拍摄中的光线选择和运用技巧",
+  "items": [
+    {
+      "id": "light_front",
+      "name": "顺光拍摄",
+      "description": "光线从摄影师身后照向被摄者，面部明亮无阴影，画面清晰",
+      "prompt_snippet": "front lighting, light source behind the camera illuminating faces evenly, bright and clear with minimal shadows",
+      "applicable_scenarios": ["family_photo", "team_photo", "graduation"],
+      "people_range": [1, 15],
+      "keywords": ["顺光", "正面光", "明亮", "清晰", "无阴影"],
+      "priority": 9
+    },
+    {
+      "id": "light_golden",
+      "name": "黄金时刻光线",
+      "description": "利用日出后或日落前的暖金色光线，画面温暖浪漫，人物肤色柔和",
+      "prompt_snippet": "warm golden hour lighting during sunrise or sunset, soft golden glow on faces, romantic and warm atmosphere",
+      "applicable_scenarios": ["family_photo", "wedding", "travel", "friends"],
+      "people_range": [1, 10],
+      "keywords": ["黄金时刻", "黄昏", "日落", "金色光线", "暖光", "夕阳"],
+      "priority": 10
+    },
+    {
+      "id": "light_soft",
+      "name": "柔和散射光",
+      "description": "利用云层或柔光设备散射光线，面部柔和自然，没有硬阴影",
+      "prompt_snippet": "soft diffused lighting, gentle and even illumination on faces, no harsh shadows, smooth and flattering light",
+      "applicable_scenarios": ["family_photo", "wedding", "friends"],
+      "people_range": [1, 15],
+      "keywords": ["柔光", "散射", "柔和", "软光", "均匀"],
+      "priority": 8
+    },
+    {
+      "id": "light_evening",
+      "name": "傍晚暖光",
+      "description": "傍晚时分温暖的琥珀色光线，营造温馨怀旧的氛围",
+      "prompt_snippet": "warm amber evening light, cozy and nostalgic atmosphere, soft amber tones on skin and surroundings",
+      "applicable_scenarios": ["family_photo", "festival", "travel"],
+      "people_range": [1, 8],
+      "keywords": ["傍晚", "琥珀色", "暖色调", "温馨", "怀旧"],
+      "priority": 8
+    },
+    {
+      "id": "light_indoor_soft",
+      "name": "室内柔光",
+      "description": "利用窗户自然光或室内柔光灯，避免直射闪光，画面柔和有质感",
+      "prompt_snippet": "soft indoor lighting from window light or soft boxes, natural and gentle illumination, avoiding harsh flash, textured and warm feel",
+      "applicable_scenarios": ["family_photo", "birthday", "festival"],
+      "people_range": [1, 8],
+      "keywords": ["室内", "窗光", "窗户", "柔光灯", "自然光"],
+      "priority": 7
+    },
+    {
+      "id": "light_cloudy",
+      "name": "阴天柔光",
+      "description": "阴天时的柔和均匀光线，天然的大柔光箱，适合户外人像",
+      "prompt_snippet": "soft overcast lighting, cloudy sky acting as a natural diffuser, even and flattering illumination perfect for outdoor portraits",
+      "applicable_scenarios": ["travel", "family_photo", "friends"],
+      "people_range": [1, 15],
+      "keywords": ["阴天", "多云", "柔光", "漫射光", "户外"],
+      "priority": 6
+    }
+  ]
+}

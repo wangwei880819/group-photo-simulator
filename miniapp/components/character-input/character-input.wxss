@@ -1,0 +1,148 @@
+/* components/character-input/character-input.wxss */
+
+.character-card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  border: 2rpx solid #f0f0f0;
+}
+
+/* 头部 */
+.character-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+  padding-bottom: 16rpx;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+
+.character-index {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.delete-btn {
+  font-size: 26rpx;
+  color: #ff4757;
+  padding: 4rpx 12rpx;
+}
+
+/* 字段行 */
+.field-row {
+  margin-bottom: 20rpx;
+}
+
+.field-desc {
+  margin-bottom: 0;
+}
+
+.field-label {
+  display: block;
+  font-size: 26rpx;
+  color: #888;
+  margin-bottom: 10rpx;
+}
+
+.field-input {
+  width: 100%;
+  height: 72rpx;
+  background: #f8f9fa;
+  border-radius: 10rpx;
+  padding: 0 20rpx;
+  font-size: 28rpx;
+  box-sizing: border-box;
+  border: 2rpx solid transparent;
+}
+
+.field-input:focus {
+  border-color: #4a90d9;
+  background: #fff;
+}
+
+/* 照片区域 */
+.photo-section {
+  margin-bottom: 20rpx;
+}
+
+.photo-area {
+  display: flex;
+  align-items: flex-start;
+}
+
+/* 已选照片预览 */
+.photo-preview-box {
+  position: relative;
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 12rpx;
+  overflow: hidden;
+}
+
+.photo-preview-img {
+  width: 100%;
+  height: 100%;
+}
+
+.remove-photo-btn {
+  position: absolute;
+  top: 4rpx;
+  right: 4rpx;
+  width: 36rpx;
+  height: 36rpx;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22rpx;
+  color: #fff;
+  line-height: 1;
+}
+
+/* 上传按钮 */
+.photo-upload-btn {
+  width: 140rpx;
+  height: 140rpx;
+  border: 3rpx dashed #ccc;
+  border-radius: 12rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fafafa;
+}
+
+.photo-upload-btn:active {
+  background: #f0f0f0;
+}
+
+.upload-icon {
+  font-size: 44rpx;
+  line-height: 1;
+  margin-bottom: 4rpx;
+}
+
+.upload-text {
+  font-size: 20rpx;
+  color: #999;
+}
+
+/* 描述输入 */
+.desc-input {
+  width: 100%;
+  min-height: 80rpx;
+  background: #f8f9fa;
+  border-radius: 10rpx;
+  padding: 16rpx 20rpx;
+  font-size: 26rpx;
+  box-sizing: border-box;
+  border: 2rpx solid transparent;
+}
+
+.desc-input:focus {
+  border-color: #4a90d9;
+  background: #fff;
+}

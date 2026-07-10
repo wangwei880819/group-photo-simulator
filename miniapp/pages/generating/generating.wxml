@@ -1,0 +1,44 @@
+<!--pages/generating/generating.wxml-->
+<view class="container">
+  <!-- 动画区域 -->
+  <view class="animation-area">
+    <view class="spinner">
+      <view class="dot"></view>
+      <view class="dot"></view>
+      <view class="dot"></view>
+      <view class="dot"></view>
+    </view>
+    <text class="generating-text">正在创作中...</text>
+    <text class="progress-text">{{progress}}%</text>
+  </view>
+
+  <!-- 步骤进度 -->
+  <view class="steps-area">
+    <text class="step-title">生成进度</text>
+    <view wx:for="{{stepList}}" wx:key="key" class="step-item">
+      <view class="step-dot {{currentStep === item.key ? 'active' : ''}}">
+        <text>{{item.icon}}</text>
+      </view>
+      <view class="step-info">
+        <text class="step-label {{currentStep === item.key ? 'active-text' : ''}}">{{item.label}}</text>
+        <text wx:if="{{currentStep === item.key}}" class="step-desc">{{stepDescription}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 进度条 -->
+  <view class="progress-bar">
+    <view class="progress-fill" style="width: {{progress}}%"></view>
+  </view>
+
+  <!-- 小贴士 -->
+  <view class="card tip-area" wx:if="{{tips}}">
+    <text class="tip-label">💡 拍照小贴士</text>
+    <text class="tip-text">{{tips}}</text>
+  </view>
+
+  <!-- 取消 -->
+  <view class="cancel-area">
+    <text class="cancel-btn" bindtap="onCancel">取消生成</text>
+  </view>
+</view>
